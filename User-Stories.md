@@ -152,4 +152,19 @@ As a **logged-in user**, I want to **be able to see all my plates and saved plat
 - Who is able to access the user profile?
   - Only the logged in user is able to access their own profile page
 
+## Calendar
 
+As a **logged-in user**, I want to **add plates to my calendar**, so that I can **plan out my meals to fit with my schedule*.
+
+### Questions
+- How will the user access the calendar?
+  - The calendar can be accessed in the navigation menu and through the profile page
+- Who can access the calendar?
+  - Only the logged in user can access the calendar
+
+1. **Given** that I'm a user who is authenticated
+   - **When** I want to see my calendar
+   - **Then** I must click on the calendar link from the navigation menu 
+2. **Given** that I'm a user who is authenticated 
+   - **When** I want to add a plate to my calendar
+   - **Then** I must click the date and select from my plates 
