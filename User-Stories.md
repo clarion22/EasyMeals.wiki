@@ -83,7 +83,7 @@ via a signup form**, so that I can **access Bluebird**.
    - **Then** I will still be logged in
 
 
-## See all the Plates
+## View Plates
 
 As a **logged-in user**, I want to **see all my plates made
 in EasyMeals as a grid on the profile page**, so that I can **create a balanced nutrition plan**.
